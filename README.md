@@ -1,5 +1,9 @@
 # AXIOM — Public Evidence Showcase
 
+**[Présentation en français — comprendre AXIOM](docs/PRESENTATION_FR.md)**
+
+*Showcase documentation updated on 30 December 2026.*
+
 AXIOM is a local-first, fail-closed architecture for planning, executing and
 reviewing bounded AI-agent missions. It separates mission framing, agent
 execution, independent validation, governance decisions and human approval.
@@ -9,7 +13,7 @@ the verified behavior and boundaries of the private AXIOM implementation
 without distributing its proprietary runtime, policies, private plugins or
 development history.
 
-## What AXIOM proves today
+## What the verified baseline demonstrates
 
 - missions are accepted only through explicit contracts and closed profiles;
 - ambiguous inputs stop with `NEEDS_INPUT` before agent execution;
@@ -35,7 +39,7 @@ development history.
 | Persistence and recovery scenarios | `10` |
 | Bounded claim/evidence entries | `20` |
 
-Latest local verification, performed on 8 November 2026:
+Verification of the published baseline, performed on 8 November 2026:
 
 ```text
 AXIOM_SUITE_CHECK=PASS suite_version=1.2.0 platform_version=1.1.0 manifest_files=32 platform_tests=406 skills=5 plugin=PASS migrations=5
@@ -43,6 +47,14 @@ AXIOM_SUITE_CHECK=PASS suite_version=1.2.0 platform_version=1.1.0 manifest_files
 
 The structured record is available in
 [`evidence/verification-summary.json`](evidence/verification-summary.json).
+
+## Research directions
+
+AXIOM's governance principles can be applied to reproducible research workflows:
+separated execution and critical review, controlled access, repeatable experiments,
+preserved evidence and explicit human authorization. These are illustrative
+applications, not additional verified capabilities or a new release announcement.
+The November baseline and its evidence remain unchanged.
 
 ## Architecture
 
@@ -78,7 +90,7 @@ demonstration domains.
 
 ## Safety boundary
 
-The demonstrations use synthetic, historical or frozen authorized data. They
+The published baseline demonstrations use synthetic, historical or frozen authorized data. They
 do not perform live trading, active OSINT collection, account enforcement,
 publication, purchases or any external side effect.
 
